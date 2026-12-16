@@ -1,0 +1,54 @@
+[
+  {
+    "id": "b3f1c2a9-7e4d-4c1e-9a2f-5d8e6b7c0a11",
+    "name": "Aruzhan Bekova",
+    "email": "aruzhan.bekova@example.com",
+    "phone": "+7 701 555 0101",
+    "group": "family",
+    "createdAt": "2026-12-10T09:12:04.000Z",
+    "updatedAt": "2026-12-10T09:12:04.000Z"
+  },
+  {
+    "id": "e7a24f10-3c5b-4d8e-8f61-2a9c0b4d7e33",
+    "name": "Daniyar Seitkali",
+    "email": "daniyar.s@example.com",
+    "phone": "+7 702 555 0102",
+    "group": "friends",
+    "createdAt": "2026-12-10T09:15:41.000Z",
+    "updatedAt": "2026-12-11T14:02:19.000Z"
+  },
+  {
+    "id": "4c9d1e72-8b0a-4f35-a6d2-71e5c3b9f048",
+    "name": "Madina Omarova",
+    "email": "madina.omarova@example.com",
+    "phone": "+7 705 555 0103",
+    "group": "work",
+    "createdAt": "2026-12-11T08:30:00.000Z",
+    "updatedAt": "2026-12-11T08:30:00.000Z"
+  },
+  {
+    "id": "9a0e6b5c-2d4f-4e17-b8c3-0f6a1d2e5b94",
+    "name": "Timur Akhmetov",
+    "email": "t.akhmetov@example.com",
+    "phone": "+7 707 555 0104",
+    "group": "work",
+    "createdAt": "2026-12-12T11:47:26.000Z",
+    "updatedAt": "2026-12-12T11:47:26.000Z"
+  },
+  {
+    "id": "1f8b3d6e-5a2c-47d9-9e40-c3b7a8f1d265",
+    "name": "Aigerim Nurlanova",
+    "email": "aigerim.n@example.com",
+    "group": "friends",
+    "createdAt": "2026-12-13T16:05:52.000Z",
+    "updatedAt": "2026-12-13T16:05:52.000Z"
+  },
+  {
+    "id": "6d2c8a4e-0b7f-4a93-8c15-e4f9b2a7d306",
+    "name": "Yerlan Zhumabayev",
+    "email": "yerlan.zh@example.com",
+    "phone": "+7 708 555 0106",
+    "createdAt": "2026-12-14T10:20:33.000Z",
+    "updatedAt": "2026-12-14T10:20:33.000Z"
+  }
+]
